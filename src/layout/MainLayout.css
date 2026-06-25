@@ -1,0 +1,22 @@
+.layout {
+  display: flex;
+}
+
+/* Content area */
+.content {
+  margin-left: 70px; /* collapsed sidebar width */
+  width: calc(100% - 70px);
+  min-height: 100vh;
+  background: #f5f6fa;
+  transition: all 0.3s ease;
+}
+
+/* When sidebar expands */
+.content.shift {
+  margin-left: 240px;
+  width: calc(100% - 240px);
+}
+
+.main {
+  padding: 20px;
+}
