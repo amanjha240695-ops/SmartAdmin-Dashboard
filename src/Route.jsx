@@ -1,5 +1,3 @@
-
-
 import Dashboard from "./pages/Dashboard/Dashboard";
 import Feed from "./pages/Feed/Feed";
 import Analytics from "./pages/Analytics/Analytics";
@@ -7,7 +5,7 @@ import Report from "./pages/Reports/Report";
 import Settings from "./pages/Settings/Setting";
 import MainLayout from "./layout/MainLayout";
 
-export const routes = [
+export const appRoutes = [
   {
     path: "/",
     element: (
@@ -49,4 +47,3 @@ export const routes = [
     ),
   },
 ];
-export default routes;

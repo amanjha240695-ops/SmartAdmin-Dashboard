@@ -1,13 +1,13 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import { routes } from './Route';
-import "./App.css";
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { appRoutes } from "./Route";
+
 function App() {
   return (
     <BrowserRouter>
       <Routes>
-        {routes.map((route, index) => (
+        {appRoutes.map((route) => (
           <Route
-            key={index}
+            key={route.path}
             path={route.path}
             element={route.element}
           />

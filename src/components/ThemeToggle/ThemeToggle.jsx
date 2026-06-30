@@ -1,9 +1,20 @@
-import React from 'react'
+import { FaMoon, FaSun } from "react-icons/fa";
+import { useTheme } from "../../context/ThemeContext";
+import "./ThemeToggle.css";
 
-function ThemeToggle() {
+const ThemeToggle = () => {
+  const { darkMode, setDarkMode } = useTheme();
+
   return (
-    <div>ThemeToggle</div>
-  )
-}
+    <button
+      className="theme-toggle"
+      type="button"
+      onClick={() => setDarkMode((prevMode) => !prevMode)}
+      aria-label="Toggle theme"
+    >
+      {darkMode ? <FaSun /> : <FaMoon />}
+    </button>
+  );
+};
 
-export default ThemeToggle
+export default ThemeToggle;

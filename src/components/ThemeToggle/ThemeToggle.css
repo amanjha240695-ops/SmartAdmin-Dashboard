@@ -1,0 +1,19 @@
+.theme-toggle{
+    width:45px;
+    height:45px;
+    border:none;
+    border-radius:50%;
+    background:#2563eb;
+    color:#fff;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:18px;
+    transition:.3s ease;
+}
+
+.theme-toggle:hover{
+    transform:rotate(180deg) scale(1.05);
+    background:#1d4ed8;
+}
