@@ -1,0 +1,25 @@
+.platform-chart-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  margin-top: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.chart-header h3 {
+  margin: 0;
+  font-size: 20px;
+  color: #111827;
+}
+
+.chart-header p {
+  margin-top: 5px;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .platform-chart-card {
+    padding: 15px;
+  }
+}

@@ -227,3 +227,85 @@ export const reportSummary = [
     value: "4",
   },
 ];
+
+export const platformGrowth = [
+  {
+    month: "Jan",
+    users: 100,
+  },
+  {
+    month: "Feb",
+    users: 250,
+  },
+  {
+    month: "Mar",
+    users: 100,
+  },
+  {
+    month: "Apr",
+    users: 550,
+  },
+  {
+    month: "May",
+    users: 300,
+  },
+  {
+    month: "Jun",
+    users: 1200,
+  },
+];
+
+export const revenueData = [
+  {
+    month: "Jan",
+    revenue: 120000,
+  },
+  {
+    month: "Feb",
+    revenue: 180000,
+  },
+  {
+    month: "Mar",
+    revenue: 150000,
+  },
+  {
+    month: "Apr",
+    revenue: 250000,
+  },
+  {
+    month: "May",
+    revenue: 320000,
+  },
+  {
+    month: "Jun",
+    revenue: 400000,
+  },
+];
+
+export const reportGrowth = [
+  {
+    month: "Jan",
+    reports: 20,
+  },
+  {
+    month: "Feb",
+    reports: 35,
+  },
+  {
+    month: "Mar",
+    reports: 50,
+  },
+  {
+    month: "Apr",
+    reports: 45,
+  },
+  {
+    month: "May",
+    reports: 70,
+  },
+  {
+    month: "Jun",
+    reports: 90,
+  },
+];
+

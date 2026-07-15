@@ -1,0 +1,19 @@
+.revenue-chart-card {
+  background: white;
+  border-radius: 18px;
+  padding: 20px;
+  width: 100%;
+}
+
+
+.chart-header h3 {
+  margin: 0;
+  font-size: 20px;
+}
+
+
+.chart-header p {
+  margin-top: 5px;
+  color: #6b7280;
+  font-size: 14px;
+}
